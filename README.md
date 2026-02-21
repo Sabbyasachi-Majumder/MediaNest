@@ -124,7 +124,7 @@ This strict separation of **move** vs **verify & destroy** operations drasticall
 ## 📁 Project Structure
 
 ```
-photo-mover/
+MediaNest/
 ├── src/                        # Shared logic & modules
 │   ├── __init__.py
 │   ├── config.py
@@ -159,8 +159,8 @@ photo-mover/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/photo-mover.git
-cd photo-mover
+git clone https://github.com/yourusername/MediaNest.git
+cd MediaNest
 ```
 
 ### 2️⃣ (Recommended) Create a virtual environment
